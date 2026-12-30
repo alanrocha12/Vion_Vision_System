@@ -10,7 +10,7 @@ Sistema inteligente de monitoramento por câmeras que utiliza Inteligência Arti
 
 
 
-### OBERVAÇÕES SOBRE O SISTEMA:
+### DETALHES DO SISTEMA:
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
@@ -20,7 +20,5 @@ Sistema inteligente de monitoramento por câmeras que utiliza Inteligência Arti
 
 - **3. todo risco identificado recebe um nivel determinado pelo sistema que tambem cosntara no relatorio para melhor compreeção do ocorrido**
 
-**para ter mais detalhes sobre o sistema acesse o link clicando abaixo 
-↓ ↓ ↓**
 
 ##### [REGRAS DO SISTEMA](https://1drv.ms/w/c/4da6d430e57aca14/IQBf8RkCIdlwR7KetnniThaRAWUe_l3HK_KVNo0kYu-eHDo?e=yQuUux)
