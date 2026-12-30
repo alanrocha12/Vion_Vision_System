@@ -11,5 +11,7 @@ Sistema inteligente de monitoramento por câmeras que utiliza Inteligência Arti
 
 
 ### OBERVAÇÕES SOBRE O SISTEMA:
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
--**1. ao reconhecer uma situação de riscos o sistema envia um alerta quase instantaneamente para o responsável da segurança local ou em um caso mais grave, possivelmente para os órgãos de segurança publica**
+
+- **1. ao reconhecer uma situação de riscos o sistema envia um alerta quase instantaneamente para o responsável da segurança local ou em um caso mais grave, possivelmente para os órgãos de segurança publica**
