@@ -15,3 +15,5 @@ Sistema inteligente de monitoramento por câmeras que utiliza Inteligência Arti
 
 
 - **1. ao reconhecer uma situação de riscos o sistema envia um alerta quase instantaneamente para o responsável da segurança local ou em um caso mais grave, possivelmente para os órgãos de segurança publica**
+- **2. toda a imagem que gerou um risco é previamente analisada pelo próprio sistemna antes do relatorio ser enviado**
+- **3. todo risco identificado recebe um nivel determinado pelo sistema que tambem cosntara no relatorio para melhor compreeção do ocorrido**
